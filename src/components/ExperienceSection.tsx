@@ -7,12 +7,8 @@ import { PORTFOLIO_DATA } from '@/content/portfolio';
 export function ExperienceSection() {
   const experiences = PORTFOLIO_DATA.experience;
   const [expandedIds, setExpandedIds] = useState<Record<string, boolean>>({
-    servicenow: true,
     kestra: true,
-    aws: true,
-    gcp: false,
-    'gdg-muj': false,
-    mckinsey: false,
+    servicenow: true,
   });
 
   const toggleExpand = (id: string) => {
@@ -47,7 +43,7 @@ export function ExperienceSection() {
             02 / EXPERIENCE &amp; OPEN SOURCE
           </div>
           <h2 className="mt-3 font-display text-3xl font-light tracking-tight sm:text-5xl">
-            Enterprise internships, open-source contributions, and cloud engineering.
+            Upstream open-source contributions and enterprise software engineering.
           </h2>
         </div>
 

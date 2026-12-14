@@ -31,25 +31,26 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: 'Chinmay Kashyap',
   description:
-    'Chinmay Kashyap: Machine Learning Engineer and Cloud & Backend Software Engineer (AWS & GCP). B.Tech in Computer & Communication Engineering, Manipal University Jaipur.',
+    'Chinmay Kashyap — Software Engineer focused on Cloud Infrastructure, Distributed Systems, Backend Engineering, Upstream Open Source (Kestra & Jenkins), and Applied AI.',
   keywords: [
     'Chinmay Kashyap',
-    'Machine Learning Engineer',
-    'Cloud Software Engineer',
-    'ServiceNow',
-    'Kestra Open Source',
-    'AWS Bedrock SageMaker',
-    'Google Cloud GKE Document AI',
-    'FinSight Risk Engine',
-    'CompanyQ',
-    'D.O.O.M',
-    'Manipal University Jaipur',
+    'Software Engineer',
+    'Cloud Infrastructure',
+    'Distributed Systems',
+    'Backend Systems',
+    'Razor Recon',
+    'Kestra plugin-looker',
+    'Jenkins koji-scm-plugin',
+    'TRITON x86 Kernel',
+    'D.O.O.M.',
+    'FinPath AI',
+    'AWS GCP Kubernetes',
   ],
   authors: [{ name: 'Chinmay Kashyap', url: 'https://github.com/Chinmayykashyap-git' }],
   openGraph: {
     title: 'Chinmay Kashyap',
     description:
-      'Machine Learning Engineer and Cloud & Backend Software Engineer (AWS & GCP).',
+      'Software Engineer — Cloud Infrastructure, Distributed Systems & Applied AI.',
     url: `${siteUrl}/`,
     siteName: 'Chinmay Kashyap',
     images: [
@@ -67,7 +68,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Chinmay Kashyap',
     description:
-      'Machine Learning Engineer and Cloud & Backend Software Engineer (AWS & GCP).',
+      'Software Engineer — Cloud Infrastructure, Distributed Systems & Applied AI.',
     images: [`${basePath}/og-image.svg`],
   },
 };
@@ -96,8 +97,6 @@ export default function RootLayout({
     sameAs: [
       PORTFOLIO_DATA.personal.links.github,
       PORTFOLIO_DATA.personal.links.linkedin,
-      PORTFOLIO_DATA.personal.links.leetcode,
-      PORTFOLIO_DATA.personal.links.hackerrank,
     ],
   };
 

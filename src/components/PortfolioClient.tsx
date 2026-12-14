@@ -20,7 +20,6 @@ import { FlutedGlassCanvas } from './FlutedGlassCanvas';
 import { ExperienceSection } from './ExperienceSection';
 import { SelectedWorkSection } from './SelectedWorkSection';
 import { SkillsConstellation } from './SkillsConstellation';
-import { LiveStatsSection } from './LiveStatsSection';
 import {
   AboutSection,
   CertificationsSection,
@@ -29,7 +28,6 @@ import {
 } from './PortfolioSections';
 import { RiskCaseStudyModal } from './RiskCaseStudyModal';
 import { CommandPalette } from './CommandPalette';
-import initialStats from '../../public/data/stats.json';
 
 export function PortfolioClient() {
   const { personal, navigation } = PORTFOLIO_DATA;
@@ -38,7 +36,6 @@ export function PortfolioClient() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [caseStudyOpen, setCaseStudyOpen] = useState(false);
   const [cmdOpen, setCmdOpen] = useState(false);
-  const [lcSolved, setLcSolved] = useState<number>(initialStats.leetcode.totalSolved);
 
   useEffect(() => {
     const saved = localStorage.getItem('ck_portfolio_theme');
@@ -68,17 +65,6 @@ export function PortfolioClient() {
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [cmdOpen]);
-
-  useEffect(() => {
-    fetch('./data/stats.json', { cache: 'no-store' })
-      .then((r) => (r.ok ? r.json() : null))
-      .then((d) => {
-        if (typeof d?.leetcode?.totalSolved === 'number') {
-          setLcSolved(d.leetcode.totalSolved);
-        }
-      })
-      .catch(() => {});
-  }, []);
 
   const toggleTheme = () => {
     const next = theme === 'dark' ? 'light' : 'dark';
@@ -257,11 +243,9 @@ export function PortfolioClient() {
               <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-xs opacity-70">
                 <span>Based in {personal.location}</span>
                 <span>·</span>
-                <span>{personal.degree}</span>
+                <span>AWS &amp; GCP</span>
                 <span>·</span>
-                <span>
-                  {personal.university} ({personal.graduationWindow})
-                </span>
+                <span>Upstream Open Source (Kestra &amp; Jenkins)</span>
               </div>
 
               {/* Single Primary CTA */}
@@ -284,71 +268,71 @@ export function PortfolioClient() {
                 <div className="flex items-center justify-between px-1 pb-3 text-xs">
                   <span className="inline-flex items-center gap-1.5 opacity-80">
                     <MapPin className="h-3.5 w-3.5 text-periwinkle-300" />
-                    {personal.location} · MUJ &apos;28
+                    {personal.location}
                   </span>
-                  <span className="font-mono text-[11px] text-periwinkle-300">VERIFIED DOSSIER</span>
+                  <span className="font-mono text-[11px] text-periwinkle-300">ENGINEERING SNAPSHOT</span>
                 </div>
 
-                {/* Inner Glass Card 1: Financial Risk Classifier & Patent */}
+                {/* Inner Glass Card 1: Razor Recon & Published Patent */}
                 <a
-                  href="#case-study"
+                  href="#work"
                   className="group block w-full rounded-2xl border bg-white/[0.05] p-4 text-left transition hover:border-periwinkle-300/45 hover:bg-white/[0.09]"
                 >
                   <div className="flex items-center justify-between text-xs">
-                    <span className="font-medium">Financial Risk Classifier</span>
+                    <span className="font-medium">Razor Recon · 3-Way Reconciliation</span>
                     <span className="font-mono text-[11px] text-emerald-400">
-                      Patent filed / pending ↗
+                      Patent 202611122283 A ↗
                     </span>
                   </div>
 
                   <div className="mt-3 flex items-baseline justify-between gap-2">
                     <div>
                       <div className="font-mono text-[10px] uppercase tracking-wider opacity-60">
-                        Reported Accuracy
+                        100k Records (In-Mem)
                       </div>
-                      <div className="font-display text-2xl font-normal sm:text-3xl">~94%</div>
+                      <div className="font-display text-2xl font-normal sm:text-3xl">84 ms</div>
                     </div>
 
                     <span className="rounded-full border bg-white/[0.06] px-2.5 py-0.5 font-mono text-[10px]">
-                      SMOTE · SHAP
+                      Java · Spring Boot
                     </span>
 
                     <div className="text-right">
                       <div className="font-mono text-[10px] uppercase tracking-wider opacity-60">
-                        ROC-AUC (SMOTE)
+                        D.O.O.M. (Synthetic)
                       </div>
-                      <div className="font-display text-2xl font-normal sm:text-3xl">0.950</div>
+                      <div className="font-display text-2xl font-normal sm:text-3xl">1.00 F1</div>
                     </div>
                   </div>
                 </a>
 
-                {/* Inner Glass Card 2: Enterprise Internship & Live LeetCode Solved Count */}
+                {/* Inner Glass Card 2: Upstream Open Source & Enterprise Engineering */}
                 <div className="mt-3 rounded-2xl border bg-white/[0.05] p-4">
                   <div className="flex items-center justify-between text-xs">
-                    <span className="font-medium">Software Engineering Intern at ServiceNow</span>
-                    <span className="font-mono text-[11px] text-periwinkle-300">Apr – Aug 2026</span>
+                    <span className="font-medium">Upstream Open Source &amp; Enterprise</span>
+                    <span className="font-mono text-[11px] text-periwinkle-300">PR #2 Merged</span>
                   </div>
 
                   <div className="mt-3 flex items-baseline justify-between gap-2">
                     <div>
                       <div className="font-mono text-[10px] uppercase tracking-wider opacity-60">
-                        Experience &amp; OSS
+                        Core Contributions
                       </div>
                       <div className="font-display text-xl font-normal sm:text-2xl">
-                        ServiceNow · Kestra
+                        Kestra · Jenkins
                       </div>
                     </div>
 
                     <span className="rounded-full border bg-white/[0.06] px-2.5 py-0.5 font-mono text-[10px]">
-                      AWS · GCP · McK
+                      ServiceNow
                     </span>
 
                     <div className="text-right">
                       <div className="font-mono text-[10px] uppercase tracking-wider opacity-60">
-                        LeetCode Solved
+                        Offline CI Suite
                       </div>
                       <div className="font-display text-xl font-normal sm:text-2xl">
-                        {lcSolved} Solved
+                        30+ WireMock
                       </div>
                     </div>
                   </div>
@@ -394,10 +378,7 @@ export function PortfolioClient() {
         {/* SECTION 5: SKILLS CONSTELLATION */}
         <SkillsConstellation />
 
-        {/* SECTION 6: COMPETITIVE PROGRAMMING & LIVE STATS */}
-        <LiveStatsSection />
-
-        {/* SECTION 7: CERTIFICATIONS, COURSES & VOLUNTEERING */}
+        {/* SECTION 6: RECOGNITION, AWARDS & CREDENTIALS */}
         <CertificationsSection />
 
         {/* SECTION 8: CONTACT */}

@@ -98,7 +98,7 @@ export function RiskCaseStudyModal({ isOpen, onClose }: RiskCaseStudyModalProps)
       <div className="relative flex max-h-[92vh] w-full max-w-5xl flex-col overflow-hidden rounded-3xl border border-periwinkle-300/25 bg-[#070C1E]/95 text-slate-100 shadow-[0_32px_120px_rgba(0,0,0,0.75)]">
         <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 bg-white/[0.02] px-6 py-4">
           <div className="font-mono text-xs uppercase tracking-wider text-periwinkle-200">
-            INTERACTIVE RISK SIMULATOR · FINANCIAL RISK INTELLIGENCE SYSTEM
+            EVALUATION SANDBOX · FINPATH AI &amp; RISK MODELING (PATENT APP. 202611122283 A)
           </div>
 
           <div className="flex items-center gap-2">
@@ -129,7 +129,7 @@ export function RiskCaseStudyModal({ isOpen, onClose }: RiskCaseStudyModalProps)
             5-Indicator Rule &amp; Tree Attribution Sandbox
           </h2>
           <p className="mt-2 max-w-3xl text-sm text-slate-300">
-            Adjust the five financial ratios below to inspect how `explain_company()` classifies corporate risk in `financial_risk_intelligence_system.ipynb`.
+            Illustrative 5-indicator threshold sandbox aligned with the evaluated financial risk modeling notebook and FinPath AI (Indian Patent Application No. 202611122283 A, IPO Journal Issue 49/2026, Dec 4, 2026). Scores below are illustrative and separate from empirical imbalanced-dataset recall metrics.
           </p>
 
           <div className="mt-6 grid gap-6 lg:grid-cols-12">

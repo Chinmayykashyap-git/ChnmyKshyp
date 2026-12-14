@@ -14,7 +14,7 @@ import {
   UserCheck,
   ArrowUpRight,
 } from 'lucide-react';
-import { PORTFOLIO_DATA } from '@/content/portfolio';
+import { PORTFOLIO_DATA, type CertificationItem } from '@/content/portfolio';
 
 export function AboutSection() {
   const { about } = PORTFOLIO_DATA;
@@ -44,12 +44,12 @@ export function AboutSection() {
           <div className="flex items-center justify-between border-b pb-4">
             <div>
               <span className="font-mono text-[10px] uppercase tracking-widest text-periwinkle-300">
-                RECRUITER &amp; ADMISSIONS BRIEF
+                EDUCATION &amp; BACKGROUND
               </span>
-              <h3 className="mt-0.5 font-display text-xl font-medium">30-Second Snapshot</h3>
+              <h3 className="mt-0.5 font-display text-xl font-medium">Engineering Summary</h3>
             </div>
             <span className="rounded-full border border-emerald-400/35 bg-emerald-400/10 px-3 py-1 font-mono text-[11px] text-emerald-300">
-              Verified Facts
+              Snapshot
             </span>
           </div>
 
@@ -193,17 +193,17 @@ export function ResearchPatentSection({ onOpenCaseStudy }: { onOpenCaseStudy: ()
 }
 
 export function CertificationsSection() {
-  const certs = PORTFOLIO_DATA.certifications;
+  const certs: readonly CertificationItem[] = PORTFOLIO_DATA.certifications;
 
   return (
     <section id="credentials" className="relative mx-auto max-w-7xl px-4 py-24 sm:px-6 lg:px-8">
       <div className="border-b pb-8">
         <div className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.2em] text-periwinkle-300">
           <Award className="h-3.5 w-3.5" />
-          07 / CERTIFICATIONS, WORKSHOPS &amp; OPEN-SOURCE CREDENTIALS
+          06 / RECOGNITION, AWARDS &amp; CREDENTIALS
         </div>
         <h2 className="mt-3 font-display text-3xl font-light tracking-tight sm:text-5xl">
-          Verified cloud badges, programming credentials, and technical workshops.
+          Academic awards, engineering competition results, and verified credentials.
         </h2>
       </div>
 
@@ -291,12 +291,12 @@ export function ContactSection() {
               </div>
 
               <h2 className="mt-5 font-display text-3xl font-light tracking-tight sm:text-5xl lg:text-6xl">
-                Get in touch for ML, cloud, or software roles.
+                Get in touch for systems, cloud, or applied AI engineering.
               </h2>
 
               <p className="mt-4 max-w-xl text-base leading-relaxed opacity-80">
-                Available for Machine Learning, Software Engineering, and Cloud Engineering
-                internships. Reach out directly by email or connect on GitHub and LinkedIn.
+                Reach out directly by email or connect on GitHub and LinkedIn to discuss backend
+                systems, cloud infrastructure, upstream open source, or applied AI work.
               </p>
 
               {/* Copy-to-Clipboard Email Bar */}
@@ -328,8 +328,6 @@ export function ContactSection() {
               {[
                 { label: 'GitHub (@Chinmayykashyap-git)', href: personal.links.github },
                 { label: 'LinkedIn', href: personal.links.linkedin },
-                { label: 'LeetCode (@chinmayykashyap)', href: personal.links.leetcode },
-                { label: 'HackerRank (@wrkchinmay)', href: personal.links.hackerrank },
                 { label: 'AWS Builder Center Article', href: personal.links.awsArticle },
               ].map((link) => (
                 <a
@@ -406,7 +404,7 @@ export function ContactSection() {
                   required
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
-                  placeholder="Hi Chinmay, reaching out regarding an ML or Cloud Software Engineering internship..."
+                  placeholder="Hi Chinmay, reaching out regarding a software engineering or cloud infrastructure role..."
                   className="mt-1.5 w-full rounded-xl border bg-white/[0.04] px-3.5 py-2.5 text-sm placeholder:opacity-45 focus:border-periwinkle-300 focus:outline-none"
                 />
               </div>

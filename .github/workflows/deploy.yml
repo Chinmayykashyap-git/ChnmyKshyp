@@ -34,9 +34,6 @@ jobs:
       - name: Install dependencies
         run: npm ci || npm install
 
-      - name: Refresh live stats before build (best-effort)
-        run: node scripts/fetch-stats.mjs || true
-
       - name: Build Next.js static export
         env:
           NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}

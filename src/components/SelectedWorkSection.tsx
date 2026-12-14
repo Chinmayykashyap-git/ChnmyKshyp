@@ -35,7 +35,7 @@ export function SelectedWorkSection({ onOpenCaseStudy }: SelectedWorkSectionProp
             </h2>
           </div>
           <p className="max-w-md font-mono text-xs opacity-70">
-            Ordered by primary engineering depth: CompanyQ, D.O.O.M, and FinSight Risk Engine, followed by research and cloud infrastructure deliverables.
+            Ordered by engineering depth: Razor Recon, Kestra &amp; Jenkins upstream plugins, and TRITON, followed by D.O.O.M., FinPath AI, and cloud infrastructure systems.
           </p>
         </div>
 
@@ -180,7 +180,7 @@ export function SelectedWorkSection({ onOpenCaseStudy }: SelectedWorkSectionProp
               Additional Engineering &amp; Research Deliverables
             </h3>
             <span className="font-mono text-xs opacity-65">
-              Independent repositories &amp; cloud pipelines (04 – 06)
+              Forensic systems, patent-published ML &amp; cloud pipelines (04 – 06)
             </span>
           </div>
 

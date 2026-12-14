@@ -14,9 +14,9 @@ export function SkillsConstellation() {
     category: string;
     code: string;
   }>({
-    name: 'Random Forest',
-    context: '200–300 tree ensembles for corporate risk classification',
-    category: 'ML & AI',
+    name: 'Java',
+    context: 'Razor Recon, Kestra plugin-looker, Jenkins plugins',
+    category: 'Languages',
     code: '01',
   });
 
@@ -32,7 +32,7 @@ export function SkillsConstellation() {
             05 / TECHNICAL SKILLS &amp; TOOLING
           </div>
           <h2 className="mt-3 font-display text-3xl font-light tracking-tight sm:text-5xl">
-            Capabilities across machine learning, cloud infrastructure, and software systems.
+            Proven technologies backed by shipped repositories and upstream work.
           </h2>
         </div>
 

@@ -96,24 +96,34 @@ export function CommandPalette({
     })),
     ...[
       {
-        id: 'proj-companyq',
-        label: 'Open CompanyQ Live Application (132 Employers · 65 Questions)',
-        url: 'https://chinmayykashyap-git.github.io/CompanyQ/',
+        id: 'proj-razor-recon',
+        label: 'Open Razor Recon Repository (100k records / 84 ms)',
+        url: 'https://github.com/Chinmayykashyap-git/RazorRecon',
+      },
+      {
+        id: 'proj-kestra-looker',
+        label: 'Open Kestra Looker Plugin (kestra-io/plugin-looker)',
+        url: 'https://github.com/kestra-io/plugin-looker',
+      },
+      {
+        id: 'proj-triton',
+        label: 'Open TRITON Repository (32-Bit x86 OS Kernel)',
+        url: 'https://github.com/Chinmayykashyap-git/TRITON',
       },
       {
         id: 'proj-doom',
-        label: 'Open D.O.O.M Repository (Manifest Forensics & ML Anomaly Engine)',
+        label: 'Open D.O.O.M. Repository (Dual-DB Forensics · 1st Place TECHIDEATE)',
         url: 'https://github.com/Chinmayykashyap-git/D.O.O.M',
       },
       {
         id: 'proj-finsight',
-        label: 'Open FinSight Risk Engine Repository (6,819 Companies · SHAP)',
+        label: 'Open FinSight Risk Engine Repository (Imbalanced Bankruptcy ML)',
         url: 'https://github.com/Chinmayykashyap-git/FinSight-Risk-Engine',
       },
       {
-        id: 'proj-fris',
-        label: 'Open Financial Risk Intelligence System Repository',
-        url: 'https://github.com/Chinmayykashyap-git/financial-risk-intelligence-system',
+        id: 'proj-companyq',
+        label: 'Open CompanyQ Repository (Tiered Employer Evidence)',
+        url: 'https://github.com/Chinmayykashyap-git/CompanyQ',
       },
     ].map((proj) => ({
       id: proj.id,
@@ -136,16 +146,6 @@ export function CommandPalette({
         id: 'li',
         label: 'Open LinkedIn Profile',
         url: PORTFOLIO_DATA.personal.links.linkedin,
-      },
-      {
-        id: 'lc',
-        label: 'Open LeetCode Profile (@chinmayykashyap)',
-        url: PORTFOLIO_DATA.personal.links.leetcode,
-      },
-      {
-        id: 'hr',
-        label: 'Open HackerRank Profile (@wrkchinmay)',
-        url: PORTFOLIO_DATA.personal.links.hackerrank,
       },
     ].map((ext) => ({
       id: ext.id,
