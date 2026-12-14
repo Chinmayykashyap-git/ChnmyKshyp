@@ -116,11 +116,6 @@ export function CommandPalette({
         url: 'https://github.com/Chinmayykashyap-git/D.O.O.M',
       },
       {
-        id: 'proj-finsight',
-        label: 'Open FinSight Risk Engine Repository (Imbalanced Bankruptcy ML)',
-        url: 'https://github.com/Chinmayykashyap-git/FinSight-Risk-Engine',
-      },
-      {
         id: 'proj-companyq',
         label: 'Open CompanyQ Repository (Tiered Employer Evidence)',
         url: 'https://github.com/Chinmayykashyap-git/CompanyQ',
@@ -136,6 +131,17 @@ export function CommandPalette({
         onClose();
       },
     })),
+    {
+      id: 'proj-finpath',
+      group: 'Selected Projects',
+      label: 'Inspect FinPath AI (Indian Patent App. 202611122283 A)',
+      shortcut: 'PATENT',
+      icon: Sparkles,
+      run: () => {
+        onClose();
+        onOpenCaseStudy();
+      },
+    },
     ...[
       {
         id: 'gh',
